@@ -8,10 +8,41 @@ body{
   background:#0b1020;
 }
 .appHeader{
-  padding: 1rem;
-  text-align:center;
+  padding: 1rem 1.5rem;
+  align-items:center;
+  display:flex;
+  justify-content:space-between;
+}
+/* Navigation Styles */
+nav{
+  display:flex;
+  gap:1.5rem; /* Space between links */
+}
+/* Navigation Link Styles */
+nav a {
+  color: white;
+  text-decoration:none; /* Remove underline */
+}
+/* Navigation Link Hover Effect */
+nav a:hover{
+  color:#a3e635;
+}
+.loginButton{
+  text-decoration:none;
+  background-color: #a3e635;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 200px;
+  cursor: pointer;
+}
+.loginButton:hover{
+  background-color:white;
+  color:black;
 }
 .siteName{
+  font-size:20px;
   font-weight: bold;
   margin: 0;
 }
@@ -33,4 +64,13 @@ body{
   background:
   linear-gradient(rgb(11 16 32 / 70%), rgb(11 16 32 / 60%)),
   url("./assets/coverPage.jpg") center/cover;
+}
+.introText{
+  max-width:60ch;
+  margin:0 auto 1rem;
+  font-size:1.1rem;
+  color:lightgray;
+}
+.classTypes{
+  color:#a3e635;
 }
