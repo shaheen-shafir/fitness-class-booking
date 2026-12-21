@@ -1,4 +1,7 @@
+import {Routes,Route} from"react-router-dom";
 import Home from './pages/Home';
+import Classes from "./pages/Classes";
+import Login from "./pages/Login";
 
 function App(){
   return (
@@ -15,7 +18,11 @@ function App(){
       <a href="#" className="loginButton">Login</a>
     </header>
     <main>
-      <Home />
+      <Routes>
+        <Route path="/" element={<Home/>} />
+        <Route path="/Classes" element={<Classes/>}/>
+        <Route path="/Login" element={<Login/>}/>
+      </Routes>
     </main>
     </>
   );
