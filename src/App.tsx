@@ -3,6 +3,7 @@ import Home from './pages/Home';
 import Classes from "./pages/Classes";
 import Booking from "./pages/Booking";
 import Login from "./pages/Login";
+import NotFound from "./pages/NotFound";
 
 function App(){
   return (
@@ -24,6 +25,7 @@ function App(){
         <Route path="/Classes" element={<Classes/>}/>
         <Route path="/Booking" element={<Booking/>}/>
         <Route path="/Login" element={<Login/>}/>
+        <Route path="*" element={<NotFound/>}/>
       </Routes>
     </main>
     </>
