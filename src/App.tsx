@@ -1,6 +1,7 @@
-import {Routes,Route} from"react-router-dom";
+import {Routes,Route,Link} from"react-router-dom";
 import Home from './pages/Home';
 import Classes from "./pages/Classes";
+import Booking from "./pages/Booking";
 import Login from "./pages/Login";
 
 function App(){
@@ -11,16 +12,17 @@ function App(){
         FITBOOK
       </p>
       <nav>
-        <a href="#">Home</a>
-        <a href="#">Classes</a>
-        <a href="#">My Bookings</a>
+        <Link to="/">Home</Link>
+        <Link to="/Classes">Classes</Link>
+        <Link to="/Booking">Booking</Link>
       </nav>
-      <a href="#" className="loginButton">Login</a>
+      <Link to="/Login" className="loginButton">Login</Link>
     </header>
     <main>
       <Routes>
         <Route path="/" element={<Home/>} />
         <Route path="/Classes" element={<Classes/>}/>
+        <Route path="/Booking" element={<Booking/>}/>
         <Route path="/Login" element={<Login/>}/>
       </Routes>
     </main>
